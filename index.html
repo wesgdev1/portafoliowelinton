@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welinton Suárez - Ingeniero de Sistemas</title>
+
+    <!-- Importar fuente Google Fonts - Poppins para una tipografía moderna -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Iconos de Font Awesome para redes sociales -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <!-- Enlace a nuestro archivo de estilos CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Navegación principal -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <!-- Logo/Nombre -->
+        <div class="nav-logo">
+          <h2>Welinton Suárez</h2>
+        </div>
+
+        <!-- Menú de navegación -->
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#inicio" class="nav-link">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a href="#experiencia" class="nav-link">Experiencia</a>
+          </li>
+          <li class="nav-item">
+            <a href="#proyectos" class="nav-link">Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contacto" class="nav-link">Contacto</a>
+          </li>
+        </ul>
+
+        <!-- Menú hamburguesa para móviles -->
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SECCIÓN 1: PRESENTACIÓN -->
+    <section id="inicio" class="hero">
+      <div class="hero-container">
+        <!-- Información personal -->
+        <div class="hero-content">
+          <h1 class="hero-title">
+            ¡Hola! Soy <span class="highlight">Welinton Suárez</span>
+          </h1>
+          <h2 class="hero-subtitle">Ingeniero de Sistemas</h2>
+          <p class="hero-description">
+            Profesional apasionado por la tecnología y el desarrollo de
+            software. Me especializo en crear soluciones innovadoras que
+            impulsan el crecimiento empresarial y mejoran la experiencia del
+            usuario. Con experiencia en desarrollo web, análisis de sistemas y
+            gestión de proyectos tecnológicos.
+          </p>
+
+          <!-- Botones de acción -->
+          <div class="hero-buttons">
+            <a href="#contacto" class="btn btn-primary">Contáctame</a>
+            <a href="#proyectos" class="btn btn-secondary">Ver Proyectos</a>
+          </div>
+        </div>
+
+        <!-- Foto de perfil -->
+        <div class="hero-image">
+          <img
+            src="https://res.cloudinary.com/djrdozcdw/image/upload/v1758749536/perfilperfil_allrjy.jpg"
+            alt="Welinton Suárez - Ingeniero de Sistemas"
+            class="profile-image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: EXPERIENCIA -->
+    <section id="experiencia" class="experience">
+      <div class="container">
+        <h2 class="section-title">Experiencia Profesional</h2>
+
+        <!-- Lista de experiencias laborales -->
+        <div class="experience-timeline">
+          <!-- Experiencia 1 -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 class="job-title">Desarrollador Full Stack Senior</h3>
+              <p class="company">TechSolutions Colombia | 2022 - Presente</p>
+              <ul class="job-description">
+                <li>
+                  Desarrollo de aplicaciones web escalables usando React.js y
+                  Node.js
+                </li>
+                <li>
+                  Implementación de arquitecturas de microservicios en AWS
+                </li>
+                <li>Liderazgo de equipo de 5 desarrolladores junior</li>
+                <li>Mejora del rendimiento de aplicaciones en un 40%</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Experiencia 2 -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 class="job-title">Analista de Sistemas</h3>
+              <p class="company">Innovación Digital Ltda. | 2020 - 2022</p>
+              <ul class="job-description">
+                <li>
+                  Análisis y diseño de sistemas de información empresarial
+                </li>
+                <li>
+                  Automatización de procesos que redujo costos operativos en 30%
+                </li>
+                <li>Gestión de bases de datos PostgreSQL y MySQL</li>
+                <li>Implementación de metodologías ágiles (Scrum)</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Experiencia 3 -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3 class="job-title">Desarrollador Junior</h3>
+              <p class="company">StartUp Tech | 2019 - 2020</p>
+              <ul class="job-description">
+                <li>Desarrollo de aplicaciones móviles híbridas con Ionic</li>
+                <li>
+                  Mantenimiento y actualización de sitios web corporativos
+                </li>
+                <li>Colaboración en proyectos de e-commerce</li>
+                <li>Soporte técnico y documentación de sistemas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Habilidades destacadas -->
+        <div class="skills-section">
+          <h3 class="skills-title">Habilidades Técnicas</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <i class="fab fa-js-square skill-icon"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-react skill-icon"></i>
+              <span>React.js</span>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-node-js skill-icon"></i>
+              <span>Node.js</span>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-python skill-icon"></i>
+              <span>Python</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-database skill-icon"></i>
+              <span>SQL</span>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-aws skill-icon"></i>
+              <span>AWS</span>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-docker skill-icon"></i>
+              <span>Docker</span>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-git-alt skill-icon"></i>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: PROYECTOS -->
+    <section id="proyectos" class="projects">
+      <div class="container">
+        <h2 class="section-title">Proyectos Destacados</h2>
+
+        <div class="projects-grid">
+          <!-- Proyecto 1 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop"
+                alt="Sistema de Gestión Empresarial"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Sistema de Gestión Empresarial</h3>
+              <p class="project-description">
+                Plataforma web completa para la gestión de recursos humanos,
+                inventario y facturación. Desarrollada con React.js y Node.js,
+                incluye dashboard administrativo y reportes en tiempo real.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React.js</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+              <button class="btn btn-project">Ver más</button>
+            </div>
+          </div>
+
+          <!-- Proyecto 2 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=250&fit=crop"
+                alt="App Móvil de Delivery"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">App Móvil de Delivery</h3>
+              <p class="project-description">
+                Aplicación móvil multiplataforma para servicio de delivery de
+                comidas. Incluye geolocalización, pagos en línea, seguimiento en
+                tiempo real y sistema de calificaciones.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">React Native</span>
+                <span class="tech-tag">Firebase</span>
+                <span class="tech-tag">Stripe</span>
+              </div>
+              <button class="btn btn-project">Ver más</button>
+            </div>
+          </div>
+
+          <!-- Proyecto 3 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop&q=80"
+                alt="Dashboard de Analytics"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Dashboard de Analytics</h3>
+              <p class="project-description">
+                Dashboard interactivo para visualización de datos empresariales.
+                Integra múltiples fuentes de datos y presenta métricas clave con
+                gráficos dinámicos y filtros avanzados.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">Vue.js</span>
+                <span class="tech-tag">D3.js</span>
+                <span class="tech-tag">Python</span>
+              </div>
+              <button class="btn btn-project">Ver más</button>
+            </div>
+          </div>
+
+          <!-- Proyecto 4 -->
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=250&fit=crop"
+                alt="E-commerce Personalizado"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">E-commerce Personalizado</h3>
+              <p class="project-description">
+                Tienda en línea con funcionalidades avanzadas: catálogo
+                dinámico, carrito de compras, sistema de pagos, gestión de
+                inventario y panel administrativo completo.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+              <button class="btn btn-project">Ver más</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: CONTACTO -->
+    <section id="contacto" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+
+        <div class="contact-content">
+          <!-- Formulario de contacto -->
+          <div class="contact-form-container">
+            <h3>¿Tienes un proyecto en mente?</h3>
+            <p>¡Hablemos y hagámoslo realidad juntos!</p>
+
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" required />
+              </div>
+
+              <div class="form-group">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required />
+              </div>
+
+              <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                Enviar Mensaje
+              </button>
+            </form>
+          </div>
+
+          <!-- Información de contacto y redes sociales -->
+          <div class="contact-info">
+            <h3>Conectemos</h3>
+            <p>
+              Puedes encontrarme en mis redes sociales o enviarme un mensaje
+              directo:
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>welinton.suarez@email.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+57 300 123 4567</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Bogotá, Colombia</span>
+              </div>
+            </div>
+
+            <!-- Enlaces a redes sociales -->
+            <div class="social-links">
+              <a
+                href="https://linkedin.com/in/welinton-suarez"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a
+                href="https://github.com/welinton-suarez"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://twitter.com/welinton_suarez"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="mailto:welinton.suarez@email.com" class="social-link">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Welinton Suárez - Todos los derechos reservados</p>
+      </div>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
